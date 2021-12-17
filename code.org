@@ -23,7 +23,6 @@
     }
 ```
 
----
 ## PropTypes
 | Property  | Type  | Default | Required | Description
 |--------- | ----- |  ------  |   -----  | -----------
