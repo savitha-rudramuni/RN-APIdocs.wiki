@@ -25,8 +25,8 @@
 
 ---
 ## PropTypes
-Property  | Type  | Default | Required | Description
---------- | :---: |  :---:  |   :---:  | -----------
-registerApp | custom | () => {} | false | Function to be called on app starts
-unregisterApp | custom | () => {} | false | This props enable the account to be removed after process
-type | custom | none | false | Indicates how the info will be presented to user
+| Property  | Type  | Default | Required | Description
+|--------- | ----- |  ------  |   -----  | -----------
+|registerApp | custom | () => {} | false | Function to be called on app starts
+|unregisterApp | custom | () => {} | false | This props enable the account to be removed after process
+|type | custom | none | false | Indicates how the info will be presented to user
