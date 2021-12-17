@@ -1,8 +1,5 @@
-* Registration
+* Configure And Register
 
-** Configure App
-
----
 
 *** Registers this app installation with Responsys.
 
