@@ -23,8 +23,8 @@
     }
 ```
 
----
-## PropTypes
+
+*** PropTypes
 |Property  | Type  | Default | Required | Description
 |--------- | :---: |  :---:  |   :---:  | -----------
 |registerApp | custom | () => {} | false | Registers this app installation with Responsys
