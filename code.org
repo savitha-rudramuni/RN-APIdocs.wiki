@@ -1,1 +1,32 @@
- code
+# Registration
+
+  Configure App
+
+---
+
+## Registers this app installation with Responsys.
+
+```
+     static registerApp(useLocation, callback) {
+        if (Platform.OS === \'android\') {
+            RCTPushIOManager.registerApp(useLocation, callback);
+        } else {
+            RCTPushIOManager.registerApp(callback);
+        }
+    }
+```
+## Unregister this app installation with Responsys. This will prevent the app from receiving push notifications.
+
+```
+    static unregisterApp(callback) {
+        RCTPushIOManager.unregisterApp(callback);
+    }
+```
+
+---
+## PropTypes
+Property  | Type  | Default | Required | Description
+--------- | :---: |  :---:  |   :---:  | -----------
+registerApp | custom | () => {} | false | Function to be called on app starts
+unregisterApp | custom | () => {} | false | This props enable the account to be removed after process
+type | custom | none | false | Indicates how the info will be presented to user
