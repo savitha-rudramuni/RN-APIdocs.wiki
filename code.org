@@ -26,7 +26,6 @@
 
 *** PropTypes
 |Property  | Type  | Default | Required | Description
-|--------- | :---: |  :---:  |   :---:  | -----------
 |registerApp | custom | () => {} | false | Registers this app installation with Responsys
 |unregisterApp | custom | () => {} | false | Unregister this app installation with Responsys
 |useLocation | custom | true | false | Whether to send location data along with the registration request. Passing `true` will show the default system location permission dialog prompt.
