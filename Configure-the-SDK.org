@@ -5,18 +5,14 @@
 
 ```
      static registerApp(useLocation, callback) {
-        if (Platform.OS === \'android\') {
-            RCTPushIOManager.registerApp(useLocation, callback);
-        } else {
-            RCTPushIOManager.registerApp(callback);
-        }
+        RCTManager.registerApp(callback);
     }
 ```
 *** Unregister this app installation with Responsys. This will prevent the app from receiving push notifications.
 
 ```
     static unregisterApp(callback) {
-        RCTPushIOManager.unregisterApp(callback);
+        RCTManager.unregisterApp(callback);
     }
 ```
 
